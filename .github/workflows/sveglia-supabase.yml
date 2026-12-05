@@ -1,0 +1,32 @@
+# Legge una volta al giorno il server delle segnalazioni di KneeDownMap (Supabase gratuito),
+# per ridurre il rischio che vada in pausa per poca attività. Quanta attività basti, non è documentato nell'avviso.
+# Solo lettura (riquadro vuoto nel golfo di Guinea): non scrive niente. Se il server non risponde, il giro fallisce.
+# Segreti del repository: SUPABASE_URL e SUPABASE_CHIAVE_PUBBLICA (la chiave publishable, mai quella segreta).
+name: Sveglia segnalazioni
+
+on:
+  schedule:
+    - cron: "43 11 * * *"   # ogni giorno alle 11:43 UTC
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  sveglia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Lettura dal server
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_CHIAVE_PUBBLICA: ${{ secrets.SUPABASE_CHIAVE_PUBBLICA }}
+        run: |
+          if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_CHIAVE_PUBBLICA" ]; then
+            echo "Mancano i segreti SUPABASE_URL o SUPABASE_CHIAVE_PUBBLICA"; exit 1
+          fi
+          stato=$(curl -sS -o /dev/null -w '%{http_code}' --max-time 30 --retry 2 \
+            -H "apikey: $SUPABASE_CHIAVE_PUBBLICA" -H "Content-Type: application/json" \
+            -d '{"p_lat_min":0,"p_lon_min":0,"p_lat_max":0.01,"p_lon_max":0.01}' \
+            "${SUPABASE_URL%/}/rest/v1/rpc/segnalazioni_vicine")
+          echo "Risposta del server: $stato"
+          [ "$stato" = "200" ]
