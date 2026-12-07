@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato_il": "2026-12-06T10:18:57+00:00",
+ "generato_il": "2026-12-07T01:38:01+00:00",
  "circuiti": {
   "misano": {
    "nome": "Misano World Circuit Marco Simoncelli",
@@ -94,7 +94,7 @@
    "url": "https://www.misanocircuit.com/events",
    "chi_vende": "organizzatori esterni",
    "condizioni": "Nessuna condizione d'uso sul sito (solo privacy, cookie e regolamento di pista). robots.txt permette tutto tranne /admin. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 32
   },
@@ -104,7 +104,7 @@
    "url": "https://motorsport.vallelunga.it/pl-moto-2/",
    "chi_vende": "il circuito, più giornate di partner",
    "condizioni": "Nessuna condizione d'uso trovata su motorsport.vallelunga.it (menu e piè di pagina). robots.txt blocca solo /wp-admin/. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 8
   },
@@ -114,7 +114,7 @@
    "url": "https://www.autodromovarano.it/calendario/",
    "chi_vende": "il circuito (SO.GE.S.A.), più organizzatori esterni",
    "condizioni": "Il link \"Terms & Conditions\" del sito porta a una pagina che non esiste (404). Nessun divieto trovato. robots.txt non vieta niente. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 0
   },
@@ -124,7 +124,7 @@
    "url": "https://www.mugellocircuit.it/it/eventi/prove-libere-moto",
    "chi_vende": "organizzatori esterni",
    "condizioni": "Nessuna condizione d'uso sul sito (piè di pagina: privacy, accessibilità, codice di condotta, cookie). robots.txt blocca solo cartelle di sistema. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 0
   },
@@ -134,7 +134,7 @@
    "url": "https://shop.circuitotazionuvolari.it/",
    "chi_vende": "il circuito, per conto suo e degli operatori",
    "condizioni": "Termini e condizioni del negozio: riserva il diritto d'autore sui messaggi pubblicati, non vieta la raccolta automatica. Prendiamo solo fatti (data, prezzo) e rimandiamo alla pagina. robots.txt blocca solo /wp-admin/. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 1
   },
@@ -144,19 +144,19 @@
    "url": "https://www.promoracing.it/it/calendario/moto",
    "chi_vende": "organizzatore",
    "condizioni": "Nessuna condizione d'uso del sito: ci sono solo \"Termini e Condizioni di Pagamento\" per chi compra, privacy e cookie. Nessun robots.txt. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-11-30T11:31:37+00:00",
-   "esito": "errore il 2026-12-06T10:18:57+00:00: 'ascii' codec can't encode character '\\u25bb' in position 39: ordinal not in range(128)",
-   "turni": 0
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
+   "esito": "ok",
+   "turni": 45
   },
   "portamiinpista": {
    "id": "portamiinpista",
    "nome": "Portami in Pista, prove libere moto",
-   "url": "https://www.portamiinpista.it/TrackDays/",
+   "url": "https://www.portamiinpista.it/Blog/trackdays",
    "chi_vende": "organizzatore",
    "condizioni": "Nessuna condizione d'uso pubblicata (solo privacy, cookie, regolamento di pista; \"All Rights Reserved\" generico). robots.txt vieta solo il modulo di pagamento e l'area riservata: noi lo linkiamo, non lo apriamo. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-11-28T10:21:27+00:00",
-   "esito": "errore il 2026-12-06T10:18:57+00:00: HTTP Error 404: Not Found",
-   "turni": 0
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
+   "esito": "ok",
+   "turni": 29
   },
   "rossocorsa": {
    "id": "rossocorsa",
@@ -164,7 +164,7 @@
    "url": "https://www.rossocorsaonline.com/prove",
    "chi_vende": "organizzatore",
    "condizioni": "Le condizioni d'uso vietano di riprendere i contenuti senza consenso. Consenso scritto di GSA Organization (Veronica Amato) il 2026-10-28: date e link alla loro pagina per comprare. Il prezzo solo se lo pubblicano loro.",
-   "ultima_lettura": "2026-12-06T10:18:57+00:00",
+   "ultima_lettura": "2026-12-07T01:38:01+00:00",
    "esito": "ok",
    "turni": 0
   }
@@ -174,73 +174,73 @@
    "id": "imola",
    "nome": "Autodromo di Imola",
    "url": "https://www.autodromoimola.it/termini-e-condizioni-di-utilizzo/",
-   "motivo": "Le condizioni d'uso vietano di copiare, ripubblicare o \"caricare da programma\" i contenuti senza consenso. Serve il permesso scritto."
+   "motivo": "Le sue date non le riportiamo: guardale sul suo sito."
   },
   {
    "id": "cremona",
    "nome": "Cremona Circuit",
    "url": "https://cremonacircuit.it/booking/",
-   "motivo": "Le date moto stanno nel sistema di prenotazione, che risponde solo con un codice di sessione della pagina. Il calendario pubblico mostra auto e kart, ed è fermo a dicembre 2026. Da rifare."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "magione",
    "nome": "Autodromo di Magione",
    "url": "https://www.autodromomagione.com/calendario/",
-   "motivo": "Il calendario del sito non ha eventi futuri (letto il 2026-10-21). Le prove libere si vendono nel negozio del sito: da guardare quando escono le date 2027."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "monza",
    "nome": "Autodromo di Monza",
    "url": "https://www.monzanet.it/",
-   "motivo": "Nel calendario (58 eventi fino a dicembre 2026) nessuna giornata moto aperta al pubblico."
+   "motivo": "Non abbiamo trovato giornate moto aperte al pubblico nel suo calendario."
   },
   {
    "id": "adria",
    "nome": "Adria International Raceway",
    "url": "https://www.adriaraceway.com/",
-   "motivo": "Il sito risponde 403 (accesso negato) allo script."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "franciacorta",
    "nome": "Autodromo di Franciacorta",
    "url": "https://www.autodromodifranciacorta.it/",
-   "motivo": "Il dominio trovato porta al kartodromo. Il sito del circuito moto va ancora trovato."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "gully",
    "nome": "Gully Racing (organizzatore)",
    "url": "https://www.gullyracing.it/",
-   "motivo": "Oggi vende solo date in Spagna. Le sue date a Misano arrivano dal calendario del circuito."
+   "motivo": "Delle sue giornate compaiono solo quelle elencate dai circuiti."
   },
   {
    "id": "proveliberemoto",
    "nome": "proveliberemoto.it / MES Experience (organizzatore)",
    "url": "https://www.proveliberemoto.it/it/28-calendario",
-   "motivo": "Il 21/10/2026 nessuna giornata in vendita nei mesi del calendario, e le date sono scritte senza anno. Da riguardare quando esce la stagione 2027."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "gasss",
    "nome": "Gasss (organizzatore)",
    "url": "https://www.gasss.eu/impressum",
-   "motivo": "La pagina legale vieta di riusare testi e informazioni del sito senza consenso. Le sue date a Misano e al Mugello arrivano dai circuiti, ma senza il prezzo (645-695 € sul suo sito)."
+   "motivo": "Delle sue giornate compaiono solo quelle elencate dai circuiti, senza prezzo."
   },
   {
    "id": "eleven",
    "nome": "Eleven Riding Life / Team Mora Moto (organizzatore)",
    "url": "https://www.elevenridinglife.com/track-days/",
-   "motivo": "Il 21/10/2026 nessuna giornata in vendita (solo simulatore e servizi). Ha un catalogo leggibile: si aggiunge quando escono le date 2027."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "emg",
    "nome": "EMG Eventi / MotoXRacing (organizzatore)",
    "url": "https://emgeventi.it/events/",
-   "motivo": "La pagina degli eventi non elenca date il 21/10/2026."
+   "motivo": "Qui non abbiamo ancora le sue date: guardale sul suo sito."
   },
   {
    "id": "primainpista",
    "nome": "PrimainPista (organizzatore)",
    "url": "https://www.primainpista.it/",
-   "motivo": "Il calendario del sito è vuoto. Le sue giornate al Tazio Nuvolari arrivano dal negozio del circuito."
+   "motivo": "Delle sue giornate compaiono solo quelle in vendita dai circuiti."
   }
  ],
  "turni": [
@@ -265,7 +265,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -290,7 +290,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-03-29",
+   "data_fine": "2027-03-29",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-%E2%96%BB-special-price",
+   "note": "PROVE MOTO ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -315,7 +340,132 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-04-09",
+   "data_fine": "2027-04-09",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
+   "note": "PROVE MOTO ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-04-10",
+   "data_fine": "2027-04-10",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
+   "note": "PROVE MOTO ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-04-16",
+   "data_fine": "2027-04-16",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-04-17",
+   "data_fine": "2027-04-17",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-04-18",
+   "data_fine": "2027-04-18",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -340,7 +490,82 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-04-23",
+   "data_fine": "2027-04-23",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+   "note": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-04-24",
+   "data_fine": "2027-04-24",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+   "note": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-04-25",
+   "data_fine": "2027-04-25",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+   "note": "PROVE MOTO turni / sessione finale ▻ SPECIAL PRICE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -365,7 +590,57 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-05-08",
+   "data_fine": "2027-05-08",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": null,
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.710/suzuki-tester-day-experience",
+   "note": "SUZUKI TESTER DAY EXPERIENCE · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.710/suzuki-tester-day-experience",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-05-09",
+   "data_fine": "2027-05-09",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -390,7 +665,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -415,7 +690,57 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-05-15",
+   "data_fine": "2027-05-15",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-05-16",
+   "data_fine": "2027-05-16",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -425,12 +750,12 @@
    "data_fine": "2027-05-17",
    "organizzatore": "PROMO RACING",
    "veicolo": "moto",
-   "tipo": null,
+   "tipo": "a turni",
    "orario": "09:00-18:00",
    "prezzo": null,
    "contatti": {
     "telefono": "+39 055 480553",
-    "email": null,
+    "email": "info@promoracing.it",
     "sito": "http://www.PROMORACING.IT"
    },
    "prenota": "http://www.PROMORACING.IT",
@@ -440,7 +765,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    },
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -465,7 +796,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -490,7 +821,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -515,7 +846,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -540,7 +871,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-02",
+   "data_fine": "2027-06-02",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.714/prove-moto",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.714/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -550,12 +906,12 @@
    "data_fine": "2027-06-07",
    "organizzatore": "PROMO RACING",
    "veicolo": "moto",
-   "tipo": null,
+   "tipo": "a turni",
    "orario": "09:00-18:00",
    "prezzo": null,
    "contatti": {
     "telefono": "+39 055 480553",
-    "email": null,
+    "email": "info@promoracing.it",
     "sito": "http://www.PROMORACING.IT"
    },
    "prenota": "http://www.PROMORACING.IT",
@@ -565,7 +921,38 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    },
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-13",
+   "data_fine": "2027-06-13",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -590,7 +977,132 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-14",
+   "data_fine": "2027-06-14",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-18",
+   "data_fine": "2027-06-18",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-19",
+   "data_fine": "2027-06-19",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-06-20",
+   "data_fine": "2027-06-20",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-06-21",
+   "data_fine": "2027-06-21",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.718/prove-moto-",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.718/prove-moto-",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -615,7 +1127,132 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-07-16",
+   "data_fine": "2027-07-16",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-07-17",
+   "data_fine": "2027-07-17",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-07-17",
+   "data_fine": "2027-07-17",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-07-18",
+   "data_fine": "2027-07-18",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-07-18",
+   "data_fine": "2027-07-18",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -640,7 +1277,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -650,12 +1287,12 @@
    "data_fine": "2027-07-27",
    "organizzatore": "PROMO RACING",
    "veicolo": "moto",
-   "tipo": null,
+   "tipo": "a turni",
    "orario": "09:00-18:00",
    "prezzo": null,
    "contatti": {
     "telefono": "+39 055 480553",
-    "email": null,
+    "email": "info@promoracing.it",
     "sito": "http://www.PROMORACING.IT"
    },
    "prenota": "http://www.PROMORACING.IT",
@@ -665,7 +1302,38 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    },
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "misano",
+   "data_inizio": "2027-07-27",
+   "data_fine": "2027-07-27",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -690,7 +1358,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -715,7 +1383,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -740,7 +1408,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -765,7 +1433,82 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-08-20",
+   "data_fine": "2027-08-20",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-08-21",
+   "data_fine": "2027-08-21",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-08-22",
+   "data_fine": "2027-08-22",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -790,7 +1533,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-08-28",
+   "data_fine": "2027-08-28",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -815,7 +1583,82 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-08-29",
+   "data_fine": "2027-08-29",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
+   "note": "PROVE MOTO · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-09-14",
+   "data_fine": "2027-09-14",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "cremona",
+   "data_inizio": "2027-09-19",
+   "data_fine": "2027-09-19",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.724/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.724/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -840,7 +1683,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -865,7 +1708,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -890,7 +1733,82 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-09-26",
+   "data_fine": "2027-09-26",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-09-27",
+   "data_fine": "2027-09-27",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-09-28",
+   "data_fine": "2027-09-28",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+   "note": "PROVE MOTO turni / sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -900,12 +1818,12 @@
    "data_fine": "2027-10-02",
    "organizzatore": "PROMO RACING",
    "veicolo": "moto",
-   "tipo": null,
+   "tipo": "a turni",
    "orario": "09:00-18:00",
    "prezzo": null,
    "contatti": {
     "telefono": "+39 055 480553",
-    "email": null,
+    "email": "info@promoracing.it",
     "sito": "http://www.PROMORACING.IT"
    },
    "prenota": "http://www.PROMORACING.IT",
@@ -915,7 +1833,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    },
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.726/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -940,7 +1864,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-10-08",
+   "data_fine": "2027-10-08",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -965,7 +1914,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-10-09",
+   "data_fine": "2027-10-09",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -990,7 +1964,32 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-10-10",
+   "data_fine": "2027-10-10",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+   "note": "Prove moto · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -1015,7 +2014,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   },
@@ -1025,12 +2024,12 @@
    "data_fine": "2027-10-17",
    "organizzatore": "PROMO RACING",
    "veicolo": "moto",
-   "tipo": null,
+   "tipo": "a turni",
    "orario": "09:00-18:00",
    "prezzo": null,
    "contatti": {
     "telefono": "+39 055 480553",
-    "email": null,
+    "email": "info@promoracing.it",
     "sito": "http://www.PROMORACING.IT"
    },
    "prenota": "http://www.PROMORACING.IT",
@@ -1040,7 +2039,38 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-06T10:18:57+00:00"
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    },
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.727/prove-moto",
+     "letto_il": "2026-12-07T01:38:01+00:00"
+    }
+   ]
+  },
+  {
+   "circuito": "mugello",
+   "data_inizio": "2027-10-18",
+   "data_fine": "2027-10-18",
+   "organizzatore": "Promo Racing",
+   "veicolo": "moto",
+   "tipo": "a turni",
+   "orario": null,
+   "prezzo": null,
+   "contatti": {
+    "telefono": null,
+    "email": "info@promoracing.it",
+    "sito": "https://www.promoracing.it"
+   },
+   "prenota": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale",
+   "note": "PROVE MOTO con sessione finale · Disponibile",
+   "fonti": [
+    {
+     "id": "promoracing",
+     "nome": "Promo Racing, calendario prove libere moto",
+     "url": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale",
+     "letto_il": "2026-12-07T01:38:01+00:00"
     }
    ]
   }
