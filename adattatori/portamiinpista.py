@@ -8,7 +8,7 @@ from .comune import circuito_da_nome, testo, turno
 FONTE = {
     "id": "portamiinpista",
     "nome": "Portami in Pista, prove libere moto",
-    "url": "https://www.portamiinpista.it/TrackDays/",
+    "url": "https://www.portamiinpista.it/Blog/trackdays",
     "chi_vende": "organizzatore",
     "condizioni": "Nessuna condizione d'uso pubblicata (solo privacy, cookie, regolamento di pista; \"All Rights Reserved\" generico). robots.txt vieta solo il modulo di pagamento e l'area riservata: noi lo linkiamo, non lo apriamo. Letto il 2026-10-21.",
 }

@@ -1,6 +1,7 @@
 """Promo Racing (Scarperia, FI): organizzatore che vende turni al Mugello, a Misano e all'estero.
 Il calendario è una griglia HTML; ogni casella ha la data completa in data-box."""
 import re
+import urllib.parse
 
 from .comune import circuito_da_nome, testo, turno
 
@@ -42,7 +43,8 @@ def raccogli(get, oggi):
             d = data_mese.group(1) + giorno.group(1).zfill(2)
         stato = re.search(r'event__available">\s*(.*?)\s*</p>', dentro, re.S)
         titolo = re.search(r'event__place">(.*?)</p>', dentro, re.S)
-        url = BASE + href
+        # alcuni indirizzi hanno simboli nel nome (es. "▻"): vanno codificati, se no la richiesta fallisce
+        url = BASE + urllib.parse.quote(href, safe="/%")
         if url not in dettagli:
             dettagli[url] = contatti(get(url))
         email, tel = dettagli[url]

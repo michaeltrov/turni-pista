@@ -102,7 +102,7 @@ footer li { margin: 0 0 6px; }
     <p>I prezzi cambiano e spesso i siti non li scrivono: prima di partire, conferma con chi organizza. Questa pagina non vende niente, rimanda sempre al sito di chi vende.</p>
     <h3>Da dove vengono i dati</h3>
     <ul id="fonti"></ul>
-    <h3>Cosa manca, e perché</h3>
+    <h3>Cosa non trovi qui</h3>
     <ul id="mancano"></ul>
     <p id="generato"></p>
     <p><a href="privacy.html">Privacy</a> · Contatti: <a href="mailto:turnipista.app@gmail.com">turnipista.app@gmail.com</a></p>
@@ -194,7 +194,7 @@ function mostra() {
     const p = prossimo();
     $("risultati").innerHTML = `<div class="vuoto">Nessun turno trovato ${esc(periodo)}.
       ${p ? `Il primo dopo: <button type="button" data-vai="${p.data_inizio}">${giorno(p.data_inizio)}, ${esc(DATI.circuiti[p.circuito].nome)}</button>` : ""}
-      <br>Molti circuiti pubblicano le date della stagione nuova fra dicembre e febbraio: qui sotto c'è chi manca.</div>`;
+      <br>D'inverno le giornate sono poche, e molti circuiti pubblicano la stagione nuova fra dicembre e febbraio.</div>`;
     return;
   }
   const perRegione = {};
@@ -205,8 +205,8 @@ function mostra() {
 
 function fondo() {
   $("fonti").innerHTML = Object.values(DATI.fonti).map((f) =>
-    `<li><a href="${esc(sicuro(f.url) || "#")}" target="_blank" rel="noopener">${esc(f.nome)}</a>: letto il ${letto(f.ultima_lettura)}, ${f.turni} turni letti.
-     ${f.esito === "ok" ? "" : `<span class="err">Ultima lettura fallita, restano i dati di prima.</span>`}</li>`).join("");
+    `<li><a href="${esc(sicuro(f.url) || "#")}" target="_blank" rel="noopener">${esc(f.nome)}</a>: letto il ${letto(f.ultima_lettura)}.
+     ${f.esito === "ok" ? "" : `<span class="err">Le sue date potrebbero non essere aggiornate.</span>`}</li>`).join("");
   $("mancano").innerHTML = DATI.non_coperte.map((f) =>
     `<li><strong>${esc(f.nome)}</strong>: ${esc(f.motivo)}</li>`).join("");
   $("generato").textContent = `Raccolta del ${letto(DATI.generato_il)}.`;
