@@ -1,6 +1,6 @@
 {
  "versione": 1,
- "generato_il": "2026-12-10T16:48:58+00:00",
+ "generato_il": "2026-12-11T18:06:28+00:00",
  "circuiti": {
   "misano": {
    "nome": "Misano World Circuit Marco Simoncelli",
@@ -94,7 +94,7 @@
    "url": "https://www.misanocircuit.com/events",
    "chi_vende": "organizzatori esterni",
    "condizioni": "Nessuna condizione d'uso sul sito (solo privacy, cookie e regolamento di pista). robots.txt permette tutto tranne /admin. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 32
   },
@@ -104,7 +104,7 @@
    "url": "https://motorsport.vallelunga.it/pl-moto-2/",
    "chi_vende": "il circuito, più giornate di partner",
    "condizioni": "Nessuna condizione d'uso trovata su motorsport.vallelunga.it (menu e piè di pagina). robots.txt blocca solo /wp-admin/. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 8
   },
@@ -114,7 +114,7 @@
    "url": "https://www.autodromovarano.it/calendario/",
    "chi_vende": "il circuito (SO.GE.S.A.), più organizzatori esterni",
    "condizioni": "Il link \"Terms & Conditions\" del sito porta a una pagina che non esiste (404). Nessun divieto trovato. robots.txt non vieta niente. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 0
   },
@@ -124,7 +124,7 @@
    "url": "https://www.mugellocircuit.it/it/eventi/prove-libere-moto",
    "chi_vende": "organizzatori esterni",
    "condizioni": "Nessuna condizione d'uso sul sito (piè di pagina: privacy, accessibilità, codice di condotta, cookie). robots.txt blocca solo cartelle di sistema. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 0
   },
@@ -134,7 +134,7 @@
    "url": "https://shop.circuitotazionuvolari.it/",
    "chi_vende": "il circuito, per conto suo e degli operatori",
    "condizioni": "Termini e condizioni del negozio: riserva il diritto d'autore sui messaggi pubblicati, non vieta la raccolta automatica. Prendiamo solo fatti (data, prezzo) e rimandiamo alla pagina. robots.txt blocca solo /wp-admin/. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 1
   },
@@ -144,7 +144,7 @@
    "url": "https://www.promoracing.it/it/calendario/moto",
    "chi_vende": "organizzatore",
    "condizioni": "Nessuna condizione d'uso del sito: ci sono solo \"Termini e Condizioni di Pagamento\" per chi compra, privacy e cookie. Nessun robots.txt. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 45
   },
@@ -154,7 +154,7 @@
    "url": "https://www.portamiinpista.it/Blog/trackdays",
    "chi_vende": "organizzatore",
    "condizioni": "Nessuna condizione d'uso pubblicata (solo privacy, cookie, regolamento di pista; \"All Rights Reserved\" generico). robots.txt vieta solo il modulo di pagamento e l'area riservata: noi lo linkiamo, non lo apriamo. Letto il 2026-10-21.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 0
   },
@@ -164,7 +164,7 @@
    "url": "https://www.rossocorsaonline.com/prove",
    "chi_vende": "organizzatore",
    "condizioni": "Le condizioni d'uso vietano di riprendere i contenuti senza consenso. Consenso scritto di GSA Organization (Veronica Amato) il 2026-10-28: date e link alla loro pagina per comprare. Il prezzo solo se lo pubblicano loro.",
-   "ultima_lettura": "2026-12-10T16:48:58+00:00",
+   "ultima_lettura": "2026-12-11T18:06:28+00:00",
    "esito": "ok",
    "turni": 0
   }
@@ -265,7 +265,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -290,7 +290,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -315,7 +315,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.692/prove-moto-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -340,7 +340,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -365,7 +365,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -390,7 +390,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.707/prove-moto-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -415,7 +415,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -440,7 +440,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -465,7 +465,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.708/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -490,7 +490,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -515,7 +515,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -540,7 +540,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -565,7 +565,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.709/prove-moto-turni-sessione-finale-%E2%96%BB-special-price",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -590,7 +590,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -615,7 +615,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.710/suzuki-tester-day-experience",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -640,7 +640,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.711/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -665,7 +665,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -690,7 +690,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -715,7 +715,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -740,7 +740,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.712/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -765,13 +765,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     },
     {
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.713/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -796,7 +796,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -821,7 +821,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -846,7 +846,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -871,7 +871,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -896,7 +896,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.714/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -921,13 +921,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     },
     {
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.715/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -952,7 +952,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -977,7 +977,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1002,7 +1002,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.716/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1027,7 +1027,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1052,7 +1052,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1077,7 +1077,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.717/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1102,7 +1102,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.718/prove-moto-",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1127,7 +1127,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1152,7 +1152,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1177,7 +1177,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1202,7 +1202,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1227,7 +1227,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.719/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1252,7 +1252,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.706/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1277,7 +1277,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1302,13 +1302,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     },
     {
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1333,7 +1333,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.720/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1358,7 +1358,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1383,7 +1383,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1408,7 +1408,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1433,7 +1433,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1458,7 +1458,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1483,7 +1483,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1508,7 +1508,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.721/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1533,7 +1533,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1558,7 +1558,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1583,7 +1583,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1608,7 +1608,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.722/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1633,7 +1633,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.723/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1658,7 +1658,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.724/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1683,7 +1683,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1708,7 +1708,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1733,7 +1733,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1758,7 +1758,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1783,7 +1783,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1808,7 +1808,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.725/prove-moto-turni-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1833,13 +1833,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     },
     {
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.726/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1864,7 +1864,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1889,7 +1889,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1914,7 +1914,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1939,7 +1939,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1964,7 +1964,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -1989,7 +1989,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.729/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -2014,7 +2014,7 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -2039,13 +2039,13 @@
      "id": "misano",
      "nome": "Misano World Circuit, calendario pista",
      "url": "https://www.misanocircuit.com/events",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     },
     {
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.727/prove-moto",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   },
@@ -2070,7 +2070,7 @@
      "id": "promoracing",
      "nome": "Promo Racing, calendario prove libere moto",
      "url": "https://www.promoracing.it/it/calendario/moto.728/prove-moto-con-sessione-finale",
-     "letto_il": "2026-12-10T16:48:58+00:00"
+     "letto_il": "2026-12-11T18:06:28+00:00"
     }
    ]
   }
