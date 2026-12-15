@@ -15,7 +15,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 
 <section id="it">
 <h1>KneeDownMap: informativa sulla privacy</h1>
-<p>Ultimo aggiornamento: 8 dicembre 2026. Vale per l'app Android KneeDownMap (<code>app.kneedownmap</code>).</p>
+<p>Ultimo aggiornamento: 16 dicembre 2026. Vale per l'app Android KneeDownMap (<code>app.kneedownmap</code>), versione 26121501 e successive; dove una riga cambia da una versione all'altra lo dice.</p>
 
 <h2>Chi tratta i dati</h2>
 <p>Titolare: <strong>Michael Trovatello</strong>, Via Camillo Cavour 55, 15121 Alessandria (ufficio postale Alessandria 3). Contatto: <a href="mailto:turnipista.app@gmail.com">turnipista.app@gmail.com</a>.</p>
@@ -29,10 +29,10 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 <h2>Cosa esce dal telefono</h2>
 <table>
 <tr><th>Quando</th><th>Cosa</th><th>A chi</th></tr>
-<tr><td>Scarichi o aggiorni le mappe</td><td>indirizzo IP, quale mappa, versione dell'app e delle mappe</td><td>server di distribuzione delle mappe del progetto CoMaps e dei suoi volontari</td></tr>
+<tr><td>Scarichi o aggiorni le mappe</td><td>indirizzo IP, quale mappa, versione dell'app e delle mappe, nome dell'app (<code>KneeDownMap/versione (Android)</code>) e lingua del telefono (per esempio «it-IT»)</td><td>Cloudflare, Inc., che ospita il nostro server delle mappe (<code>mappe.kneedownmap.uk</code>). Le versioni fino alla 26121002 scaricano invece dai server di distribuzione del progetto CoMaps e dei suoi volontari</td></tr>
 <tr><td>Apri i turni in pista</td><td>indirizzo IP</td><td>GitHub Pages (GitHub, Inc.)</td></tr>
-<tr><td>L'app aggiorna le segnalazioni vicine (automatico mentre è aperta)</td><td>un riquadro di circa 30 × 40 km attorno a te (o al centro della mappa) e indirizzo IP; il riquadro non viene salvato da noi</td><td>Supabase, il nostro fornitore del server</td></tr>
-<tr><td>Mandi una segnalazione (solo dopo «Accetto»)</td><td>tipo (sterrato, ghiaia, buche, divieto), punto, data e ora, un codice casuale dell'installazione, indirizzo IP nei registri tecnici</td><td>Supabase; gli altri utenti vedono solo tipo, punto e ora</td></tr>
+<tr><td>L'app aggiorna le segnalazioni vicine (automatico mentre è aperta)</td><td>un riquadro di circa 30 × 40 km attorno a te (o al centro della mappa) e indirizzo IP. Dalla 26121501 il centro del riquadro è arrotondato a una griglia di circa 5 km: il server riceve la zona, non la tua posizione esatta (scarto fino a circa 3 km). Le versioni fino alla 26121002 mandano il centro esatto. Il riquadro non viene salvato da noi</td><td>Supabase, il nostro fornitore del server</td></tr>
+<tr><td>Mandi una segnalazione (solo dopo «Accetto»)</td><td>tipo (sterrato, ghiaia, buche, divieto), punto, un codice casuale dell'installazione, indirizzo IP nei registri tecnici; data e ora le registra il server</td><td>Supabase; gli altri utenti vedono solo tipo, punto e ora arrotondata all'ora piena (dal 13 dicembre 2026; il server conserva l'ora esatta)</td></tr>
 <tr><td>Tocchi «Segnala un bug» e invii la mail</td><td>quello che scrivi, il tuo indirizzo mail, i dati del telefono e i registri dell'app allegati, che possono contenere punti GPS; puoi togliere l'allegato</td><td>noi, tramite Gmail (Google)</td></tr>
 <tr><td>Segnali come sbagliata o offensiva una segnalazione altrui e invii la mail</td><td>il motivo scelto, numero, tipo, punto e ora di quella segnalazione, quello che aggiungi e il tuo indirizzo mail</td><td>noi, tramite Gmail (Google)</td></tr>
 <tr><td>Accedi a OpenStreetMap e correggi la mappa (facoltativo)</td><td>le modifiche e le note che invii, con il tuo account OpenStreetMap; sono pubbliche</td><td>OpenStreetMap Foundation, secondo la sua informativa</td></tr>
@@ -42,6 +42,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 <h2>Le segnalazioni stradali</h2>
 <p>Il codice casuale nasce solo al primo invio, dopo «Accetto», e non è legato al telefono né a te. Serve a togliere i doppioni, limitare gli abusi e cancellare le tue segnalazioni. Più segnalazioni con lo stesso codice potrebbero far capire dove passi spesso: per questo le trattiamo come dati personali.</p>
 <p><strong>Base giuridica:</strong> il tuo consenso (art. 6.1.a GDPR), ritirabile in ogni momento. Mandare segnalazioni è facoltativo. Sotto i 14 anni serve il permesso di un genitore. Per mostrare le segnalazioni vicine, scaricare le mappe e rispondere alle tue richieste la base è l'esecuzione del servizio che chiedi e il nostro legittimo interesse a farlo funzionare in sicurezza.</p>
+<p>Mappe: i file sono gli stessi del progetto CoMaps, copiati sul nostro server. Cloudflare tratta l'indirizzo IP e le richieste per nostro conto, secondo il suo <a href="https://www.cloudflare.com/dpa">accordo sul trattamento dei dati</a>; per i trasferimenti verso gli Stati Uniti si appoggia al Data Privacy Framework UE-USA e alle clausole contrattuali tipo della Commissione europea. Quanto a lungo Cloudflare tenga i propri registri tecnici non lo decidiamo noi e non lo sappiamo con precisione: non possiamo indicare una durata.</p>
 
 <h2>Dove stanno e per quanto</h2>
 <ul>
@@ -64,7 +65,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 
 <section id="en" lang="en">
 <h1>KneeDownMap: privacy policy</h1>
-<p>Last updated: 8 December 2026. Applies to the KneeDownMap Android app (<code>app.kneedownmap</code>).</p>
+<p>Last updated: 16 December 2026. Applies to the KneeDownMap Android app (<code>app.kneedownmap</code>), version 26121501 and later; where a row differs between versions it says so.</p>
 
 <h2>Data controller</h2>
 <p><strong>Michael Trovatello</strong>, Via Camillo Cavour 55, 15121 Alessandria, Italy (Alessandria 3 post office). Contact: <a href="mailto:turnipista.app@gmail.com">turnipista.app@gmail.com</a>.</p>
@@ -78,10 +79,10 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 <h2>What leaves your phone</h2>
 <table>
 <tr><th>When</th><th>What</th><th>To whom</th></tr>
-<tr><td>You download or update maps</td><td>IP address, which map, app and map version</td><td>map download servers of the CoMaps project and its volunteers</td></tr>
+<tr><td>You download or update maps</td><td>IP address, which map, app and map version, app name (<code>KneeDownMap/version (Android)</code>) and phone language (for example “it-IT”)</td><td>Cloudflare, Inc., which hosts our map server (<code>mappe.kneedownmap.uk</code>). Versions up to 26121002 download instead from the distribution servers of the CoMaps project and its volunteers</td></tr>
 <tr><td>You open track days</td><td>IP address</td><td>GitHub Pages (GitHub, Inc.)</td></tr>
-<tr><td>The app refreshes nearby reports (automatic while open)</td><td>a box of about 30 × 40 km around you (or around the map centre) and IP address; we do not store the box</td><td>Supabase, our server provider</td></tr>
-<tr><td>You send a report (only after "Accept")</td><td>type (dirt road, gravel, potholes, ban), point, date and time, a random installation code, IP address in technical logs</td><td>Supabase; other users only see type, point and time</td></tr>
+<tr><td>The app refreshes nearby reports (automatic while open)</td><td>a box of about 30 × 40 km around you (or around the map centre) and IP address. From 26121501 the centre of the box is rounded to a grid of about 5 km: the server receives the area, not your exact position (off by up to about 3 km). Versions up to 26121002 send the exact centre. We do not store the box</td><td>Supabase, our server provider</td></tr>
+<tr><td>You send a report (only after "Accept")</td><td>type (dirt road, gravel, potholes, ban), point, a random installation code, IP address in technical logs; date and time are recorded by the server</td><td>Supabase; other users only see type, point and time rounded down to the hour (since 13 December 2026; the server keeps the exact time)</td></tr>
 <tr><td>You tap "Report a bug" and send the email</td><td>your text, your email address, device details and the attached app logs, which may contain GPS points; you can remove the attachment</td><td>us, through Gmail (Google)</td></tr>
 <tr><td>You flag another rider's report as wrong or offensive and send the email</td><td>the reason you chose, that report's number, type, point and time, anything you add and your email address</td><td>us, through Gmail (Google)</td></tr>
 <tr><td>You log in to OpenStreetMap and edit the map (optional)</td><td>the edits and notes you submit with your OpenStreetMap account; they are public</td><td>OpenStreetMap Foundation, under its own policy</td></tr>
@@ -91,6 +92,7 @@ h1{font-size:1.5rem}h2{font-size:1.15rem;margin-top:2rem}
 <h2>Road reports</h2>
 <p>The random code is created only with the first report, after "Accept", and is not tied to your phone or identity. It is used to skip duplicates, limit abuse and delete your reports. Several reports with the same code could reveal places you often pass, so we treat them as personal data.</p>
 <p><strong>Legal basis:</strong> your consent (art. 6.1.a GDPR), which you can withdraw at any time. Reporting is optional. Under 14 you need a parent's permission. Showing nearby reports, downloading maps and answering your requests rely on providing the service you ask for and on our legitimate interest in running it safely.</p>
+<p>Maps: the files are the same as the CoMaps project's, copied to our server. Cloudflare processes the IP address and the requests on our behalf under its <a href="https://www.cloudflare.com/dpa">data processing addendum</a>; for transfers to the United States it relies on the EU-US Data Privacy Framework and the European Commission's standard contractual clauses. How long Cloudflare keeps its own technical logs is not up to us and we do not know exactly: we cannot state a period.</p>
 
 <h2>Storage and retention</h2>
 <ul>
